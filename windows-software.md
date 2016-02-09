@@ -55,7 +55,9 @@ Programs to quickly install and update
 * KeePass Password Safe ~ A password manager.
 
 ## Network
+* [fiddler](http://www.telerik.com/fiddler) ~ View HTTP/HTTPS traffic on your computer.
 * [inSSIDer](http://www.inssider.com/) ~ Show Wifi information.
+* [WireShark](https://www.wireshark.org) ~ TCP/UDP network capturer.
 
 ## Security
 * [CryptSync](http://sourceforge.net/projects/cryptsync-sk/) ~ Local encryption and syncing using 7-zip.
