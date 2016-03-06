@@ -10,7 +10,7 @@ Programs to quickly install and update
  * [Chocolatey](http://chocolatey.org/) ~ A command line installer, like apt-get or yum.  It calls the Chocolatey repo to download and install. The binaries are installed to either `Program Files` or `%ALLUSERSPROFILE%\chocolatey` path.  By the way, check out [ChocolateyGUI](https://chocolatey.org/packages/ChocolateyGUI) for GUI installer.
 * Meh.  Good ideas, but failed to impress.  :(
  * [Cameyo](http://www.cameyo.com/) ~ A tool to create a portable app.
-  * [http://online.cameyo.com/public http://online.cameyo.com/public] ~ A public repo of existing portable apps!
+  * [http://online.cameyo.com/public](http://online.cameyo.com/public] ~ A public repo of existing portable apps!
  * [OUTDATEfighter](http://www.spamfighter.com/OUTDATEfighter/) ~ Analyze and update software on your machine.
  * [LiberKey](http://www.liberkey.com/en/) ~ A portable-application framework for USB.
 
