@@ -5,6 +5,7 @@ If you are trying to remove files and folders and ran into a problem -- unable t
 Reference:
 * http://superuser.com/questions/914782/how-do-you-list-all-processes-on-the-command-line-in-windows
 * http://www.techrepublic.com/blog/windows-and-office/quick-tip-kill-rogue-processes-with-taskkill-in-microsoft-windows/
+* https://www.youtube.com/watch?v=02C4VCc5eUg
 
     ## List tasks
     > tasklist
@@ -15,8 +16,8 @@ Reference:
     ## Kill the task -- pid(/PID), name(/IM)
     > taskkill /?
     
-    ## Display a shortname (DOS 8.3-format) and long name of files and folder
-    ## And delete a folder
+    ## Display a short name (DOS 8.3-format) and long name
+    ## and delete the file/folder
     > dir /x
     > rmdir /q /s <shortname>
 
