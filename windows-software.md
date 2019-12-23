@@ -70,11 +70,11 @@ Programs to quickly install and update
   * Cygwin ~ As always and will be de facto for Linux on Win.
     * [apt-cyg](https://github.com/transcode-open/apt-cyg) ~ Add a command-line package manager control inside cygwin!
   * [msysGit](https://msysgit.github.io/) ~ A light-weight of Unix tools (bash, git, etc) for Windows.  Mainly for git.
-* Alternatives.  In case, Cygwin is a no-go.
   * [Scoop](https://github.com/lukesampson/scoop) ~ It adds a ton of basic command-line binaries.
 * Obsolete projects.  Either dead or on a life-support.
   * [CoLinux](http://www.colinux.org/) ~ Linux on your Windows! Only works on 32-bit WinOS though.
-  * [CygwinPortable](https://github.com/CybeSystems/CygwinPortable) by CybeSystems.  * [GnuWin](http://gnuwin32.sourceforge.net/) ~ A toolbox of Unix commands for Windows.
+  * [CygwinPortable](https://github.com/CybeSystems/CygwinPortable) by CybeSystems.
+  * [GnuWin](http://gnuwin32.sourceforge.net/) ~ A toolbox of Unix commands for Windows.
   * [GOW(GNU on Windows)](https://github.com/bmatzelle/gow) ~ Another Unix tools on Windows.
   * [road bash](http://www.qhull.org/bash/doc/road-bash.html) ~ A cross-platform bash and Unix tools.
   * [Win-Bash](http://sourceforge.net/projects/win-bash/) ~ Another collection of Unix tools for Windows.
@@ -121,6 +121,7 @@ Programs to quickly install and update
   * [Print-to-HTML](https://github.com/joelpt/sublimetext-print-to-html) -- The editor does not support print, so this is a workaround.
   * [SublimeHighlight](https://github.com/n1k0/SublimeHighlight) -- Copy text/string with highlight and line numbers. Export to RTF/HTML.
 * Diff/Merge -- KDiff3, [Meld](http://meldmerge.org/), [WinMerge](http://winmerge.org/)
+* [Visual Studio Code](https://code.visualstudio.com/)
 
 ## Servers
 * [WAMP](http://www.wampserver.com/en/) ~ Windows' Apache, MySQL, and PHP.
