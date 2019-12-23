@@ -129,7 +129,6 @@ Programs to quickly install and update
 * [Uniform Server](http://www.uniformserver.com/) ~ A lightweight (portable) server solution for running a web server under the WindowsOS.
 
 ## Virtualization
-* [Otto](https://www.ottoproject.io/) ~ A successor to Vagrant.  Still new to development.
 * [Vagrant](https://www.vagrantup.com/) ~ A deployment tool to install and setup an OS using VirtualBox.
 * [VirtualBox](https://www.virtualbox.org) and [VMWare](http://www.vmware.com/) ~ Two software to create virtualized OS.
 
@@ -140,5 +139,5 @@ Programs to quickly install and update
   * Color Printing - Add color printing to VS10
   * Highlighter for Visual C++ 2010
 * VMs for Internet Explorer: IE6 to IE11
-  * http://dev.modern.ie/tools/vms/windows/
+  * https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
 
