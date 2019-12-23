@@ -9,19 +9,16 @@ Programs to quickly install and update
  * [Ninite](https://ninite.com/) ~ Create a customized exe installer for various popular applications and driver.
  * [Chocolatey](http://chocolatey.org/) ~ A command line installer, like apt-get or yum.  It calls the Chocolatey repo to download and install. The binaries are installed to either `Program Files` or `%ALLUSERSPROFILE%\chocolatey` path.  By the way, check out [ChocolateyGUI](https://chocolatey.org/packages/ChocolateyGUI) for GUI installer.
 * Meh.  Good ideas, but failed to impress.  :(
- * [Cameyo](http://www.cameyo.com/) ~ A tool to create a portable app.
-   * [public](http://online.cameyo.com/public) ~ A public repo of existing portable apps!
- * [OUTDATEfighter](http://www.spamfighter.com/OUTDATEfighter/) ~ Analyze and update software on your machine.
  * [LiberKey](http://www.liberkey.com/en/) ~ A portable-application framework for USB.
 
 ## Browser
 * Obvious: Chrome, Firefox, IE
-* Alternative: Tor, Opera, PaleMoon, Cyberfox, Maxthon, Vivaldi
+* Alternative: Tor, Opera, PaleMoon, Waterfox, Maxthon, Vivaldi
 
 ## Desktop
 * Wow
  * [Desktop Restore](http://jamie-o-connell.software.informer.com/) ~ If you hate how your icons arrangement get messed up after changing your resolution, this is your holy grail by Jamie O'Connell.
- * [Dexpot](http://http://dexpot.de/) ~ Add expose and space to your Windows.
+ * [Dexpot](https://dexpot.de/?lang=en) ~ Add expose and space to your Windows.
 * Okay
  * [BetterDesktopTool](http://www.betterdesktoptool.com/) ~ Similar to Dexpot.  It adds virtual windows, space, and expose!
  * [Power Menu 1.5.1](http://www.abstractpath.com/powermenu/) ~ A little tool to minimize any windows to your tray icon.  FYI, Dexpot also has these features.
