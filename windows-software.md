@@ -25,13 +25,14 @@ Programs to quickly install and update
  * [Virtual Win](http://virtuawin.sourceforge.net/) ~ Simpler than Dexpot. If you just need multiple virtual desktop, this is it.
 
 ## Files and Navigation
-* [Clover3](http://ejie.me/) ~ Add tabs to your File Explorer.
+* Tab to File Explorer
+  * [QTTabBar](http://qttabbar.wikidot.com/) ~ QT version
+  * [Clover3](http://ejie.me/) ~ Add tabs to your File Explorer.  Chinese version.
 * [Application Launcher](http://lifehacker.com/5835770/the-best-application-launcher-for-windows)
  * [Launchy](http://www.launchy.net/) ~ A great simple tool for launching applications.
  * [Keybreeze](http://www.keybreeze.com/) ~ Another great launcher, and it is open source.
- * [Executor](http://executor.dk/) ~ Look decent, but no longer in development.
+  * [Listary](http://www.listary.com/) ~ List files as you type in File Explorer.  Best of all, there is a fuzzy matcher!
 * [Link Shell Extension](http://schinagl.priv.at/nt/hardlinkshellext/hardlinkshellext.html) ~ A tool for adding softlink, hardlink, and junction point for Windows OS.  Softlink will work under UNIX also!
-* [Listary](http://www.listary.com/) ~ List files as you type in File Explorer.  Best of all, there is a fuzzy matcher!
 * LockHunter ~ Unlock those files that prevent deleting
 * [VistaSwitcher](http://www.ntwind.com/software/vistaswitcher.html) ~ Change the visualization of application switcher (ALT+TAB).
 
