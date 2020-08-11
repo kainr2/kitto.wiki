@@ -5,32 +5,28 @@
 ## Application Manager
 Programs to quickly install and update
 * Recommendation.  These are the most useful of them all!
- * [PortableApps](http://portableapps.com) ~ A portable-application framework.
- * [Ninite](https://ninite.com/) ~ Create a customized exe installer for various popular applications and driver.
- * [Chocolatey](http://chocolatey.org/) ~ A command line installer, like apt-get or yum.  It calls the Chocolatey repo to download and install. The binaries are installed to either `Program Files` or `%ALLUSERSPROFILE%\chocolatey` path.  By the way, check out [ChocolateyGUI](https://chocolatey.org/packages/ChocolateyGUI) for GUI installer.
+  * [PortableApps](http://portableapps.com) ~ A portable-application framework.
+  * [Ninite](https://ninite.com/) ~ Create a customized exe installer for various popular applications and driver.
+  * [Chocolatey](http://chocolatey.org/) ~ A command line installer, like apt-get or yum.  It calls the Chocolatey repo to download and install. The binaries are installed to either `Program Files` or `%ALLUSERSPROFILE%\chocolatey` path.  By the way, check out [ChocolateyGUI](https://chocolatey.org/packages/ChocolateyGUI) for GUI installer.
 * Meh.  Good ideas, but failed to impress.  :(
- * [LiberKey](http://www.liberkey.com/en/) ~ A portable-application framework for USB.
-
-## Browser
-* Obvious: Chrome, Firefox, IE
-* Alternative: Tor, Opera, PaleMoon, Waterfox, Maxthon, Vivaldi
+  * [LiberKey](http://www.liberkey.com/en/) ~ A portable-application framework for USB.
 
 ## Desktop
 * Wow
- * [Desktop Restore](http://jamie-o-connell.software.informer.com/) ~ If you hate how your icons arrangement get messed up after changing your resolution, this is your holy grail by Jamie O'Connell.
- * [Dexpot](https://dexpot.de/?lang=en) ~ Add expose and space to your Windows.
+  * [Desktop Restore](http://jamie-o-connell.software.informer.com/) ~ If you hate how your icons arrangement get messed up after changing your resolution, this is your holy grail by Jamie O'Connell.
+  * [Dexpot](https://dexpot.de/?lang=en) ~ Add expose and space to your Windows.
 * Okay
- * [BetterDesktopTool](http://www.betterdesktoptool.com/) ~ Similar to Dexpot.  It adds virtual windows, space, and expose!
- * [Power Menu 1.5.1](http://www.abstractpath.com/powermenu/) ~ A little tool to minimize any windows to your tray icon.  FYI, Dexpot also has these features.
- * [Virtual Win](http://virtuawin.sourceforge.net/) ~ Simpler than Dexpot. If you just need multiple virtual desktop, this is it.
+  * [BetterDesktopTool](http://www.betterdesktoptool.com/) ~ Similar to Dexpot.  It adds virtual windows, space, and expose!
+  * [Power Menu 1.5.1](http://www.abstractpath.com/powermenu/) ~ A little tool to minimize any windows to your tray icon.  FYI, Dexpot also has these features.
+  * [Virtual Win](http://virtuawin.sourceforge.net/) ~ Simpler than Dexpot. If you just need multiple virtual desktop, this is it.
 
 ## Files and Navigation
 * Tab to File Explorer
   * [QTTabBar](http://qttabbar.wikidot.com/) ~ QT version
   * [Clover3](http://ejie.me/) ~ Add tabs to your File Explorer.  Chinese version.
 * [Application Launcher](http://lifehacker.com/5835770/the-best-application-launcher-for-windows)
- * [Launchy](http://www.launchy.net/) ~ A great simple tool for launching applications.
- * [Keybreeze](http://www.keybreeze.com/) ~ Another great launcher, and it is open source.
+  * [Launchy](http://www.launchy.net/) ~ A great simple tool for launching applications.
+  * [Keybreeze](http://www.keybreeze.com/) ~ Another great launcher, and it is open source.
   * [Listary](http://www.listary.com/) ~ List files as you type in File Explorer.  Best of all, there is a fuzzy matcher!
 * [Link Shell Extension](http://schinagl.priv.at/nt/hardlinkshellext/hardlinkshellext.html) ~ A tool for adding softlink, hardlink, and junction point for Windows OS.  Softlink will work under UNIX also!
 * LockHunter ~ Unlock those files that prevent deleting
