@@ -24,7 +24,7 @@ In Microsoft Store, install...
 * Linux OS
 
 ## [Optional] Update Port Reservation
-As for Sept 2020, Hyper-V has a way of **dynamically* reserving thousands of ports that are normally used by different apps (sub-10K range).  This sometimes make apps failed after a restart due to reservations.  To fix this problem, we will move its reservation to 40K+ range.
+As for Sept 2020, Hyper-V has a way of **dynamically** reserving thousands of ports that are normally used by different apps (sub-10K range).  This sometimes make apps failed after a restart due to reservations.  To fix this problem, we will move its reservation to 40K+ range.
 
 ```
 ### Show what ports are being reserved
